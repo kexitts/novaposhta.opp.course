@@ -1,0 +1,16 @@
+==============================================
+             NOVA POSHTA - RECEIPT           
+==============================================
+Order number: 1
+Order date:      03.12.2026 16:52
+Sender:          Havrylov Oleh
+Sender city:     Poltava
+Recipient:       Havrylov Ihor
+Recipient city:  Lviv
+Item description: Documents
+Weight:          1.00 kg
+Service:         Documents
+Price:           70.00 UAH
+Payment:         Pay on delivery
+==============================================
+Thank you for using our services!

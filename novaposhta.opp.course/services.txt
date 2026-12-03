@@ -1,0 +1,4 @@
+1 "Documents" "Document delivery" 70 0
+2 "Parcel" "Standard parcel delivery" 80 15
+3 "Cargo" "Large cargo delivery" 120 20
+4 "palet" "palet delivery" 2400 40
